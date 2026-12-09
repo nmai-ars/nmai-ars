@@ -50,15 +50,17 @@ Desktop application for hotel management.
 - Java, MySQL.
 - Developed management features and database operations.
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nmai-ars&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=nmai-ars&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nmai-ars&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nmai-ars&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ## 🌐 Connect With Me
 
